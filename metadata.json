@@ -1,0 +1,6 @@
+{
+  "name": "Podio Sinfonico — Simulatore 3D di Direzione d'Orchestra",
+  "description": "Simulatore interattivo 3D professionale di un'orchestra sinfonica completa in sala da concerto, con sintesi Web Audio orchestrale, animazioni sincronizzate e direzione dal podio.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
